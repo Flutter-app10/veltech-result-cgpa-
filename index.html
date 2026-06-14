@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vel Tech GPA & CGPA Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <img src="logo.png" alt="Vel Tech Logo" class="logo">
+
+        <h1>GPA & CGPA Calculator</h1>
+
+        <h2>
+            Vel Tech Rangarajan Dr. Sagunthala R&D Institute
+            of Science and Technology
+        </h2>
+
+        <p>Student Academic Performance Calculator</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+
+            <h2>Semester GPA Calculator</h2>
+
+            <table id="gpaTable">
+
+                <tr>
+                    <th>Subject</th>
+                    <th>Grade</th>
+                    <th>Credits</th>
+                </tr>
+
+                <tr>
+                    <td><input type="text" placeholder="Subject"></td>
+
+                    <td>
+                        <select>
+                            <option value="10">O</option>
+                            <option value="9">A+</option>
+                            <option value="8">A</option>
+                            <option value="7">B+</option>
+                            <option value="6">B</option>
+                            <option value="5">C</option>
+                            <option value="4">D</option>
+                        </select>
+                    </td>
+
+                    <td><input type="number" value="3"></td>
+                </tr>
+
+            </table>
+
+            <button onclick="addSubject()">Add Subject</button>
+            <button onclick="calculateGPA()">Calculate GPA</button>
+
+            <div class="result" id="gpaResult">
+                GPA: 0.00
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>CGPA Calculator</h2>
+
+            <table id="cgpaTable">
+
+                <tr>
+                    <th>Semester</th>
+                    <th>GPA</th>
+                    <th>Credits</th>
+                </tr>
+
+                <tr>
+                    <td>Semester 1</td>
+                    <td><input type="number" step="0.01"></td>
+                    <td><input type="number"></td>
+                </tr>
+
+            </table>
+
+            <button onclick="addSemester()">Add Semester</button>
+            <button onclick="calculateCGPA()">Calculate CGPA</button>
+
+            <div class="result" id="cgpaResult">
+                CGPA: 0.00
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
